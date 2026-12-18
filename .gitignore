@@ -1,0 +1,19 @@
+# Build outputs
+/build/
+/dist/
+*.apk
+*.dex
+*.class
+*.ko
+
+# Local tools/binaries (built separately; see tools/README.md)
+/tools/*
+!/tools/README.md
+
+# Misc
+__pycache__/
+*.pyc
+.DS_Store
+.idea/
+*.iml
+local.properties

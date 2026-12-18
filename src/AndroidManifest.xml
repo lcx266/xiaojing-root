@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.rish.root99490"
+    android:versionCode="8"
+    android:versionName="1.8">
+
+    <uses-sdk android:minSdkVersion="28" android:targetSdkVersion="33" />
+    <uses-permission android:name="moe.shizuku.manager.permission.API_V23" />
+
+    <application
+        android:label="小鲸提权"
+        android:allowBackup="false"
+        android:extractNativeLibs="true">
+        <meta-data
+            android:name="moe.shizuku.client.V3_SUPPORT"
+            android:value="true" />
+        <activity
+            android:name=".MainActivity"
+            android:label="小鲸提权"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".CreditsActivity"
+            android:label="开源与致谢"
+            android:exported="false" />
+        <provider
+            android:name="rikka.shizuku.ShizukuProvider"
+            android:authorities="com.rish.root99490.shizuku"
+            android:enabled="true"
+            android:exported="true"
+            android:multiprocess="false" />
+    </application>
+</manifest>

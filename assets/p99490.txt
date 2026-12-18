@@ -1,0 +1,25 @@
+# PD2463 / V2463A -- PD2463D_A_17.2.11.1.W10.V000L1 (same 6.6.127 g74f250df7ca1 kernel build as PD2454B)
+# kernel 6.6.127-android15-8-g74f250df7ca1-abogki587457014-4k
+# Link-time addresses derived from image/kernel_PD2454B_17.2.13.4.Image.
+# PHLE (race A gate leak): kobj(module_sect_read) - 0x68 - 0xe00 + 0x108
+#   (kobj = &mod->mkobj.kobj; mod = this_module at MOD_DATA+0xe00,
+#    .bss at MOD_DATA+0, load_module kprobe pre_handler at .bss+0x108).
+#   Earlier formula kobj-0x68-0x1000 was 0x308 too low and panicked race B.
+#   hooks_defend .data = .bss + 0x710 = PHLE + 0x608 (log only).
+release=6.6.127-android15-8-g74f250df7ca1-abogki587457014-4k
+layout=66
+hid_sites=0xffffffc080c2c840,0xffffffc080c2c840
+wacom_sites=0xffffffc080c6dec8
+data_sites=0xffffffc080c700ac,0xffffffc080c700ac
+uhid_hid_driver=0xffffffc08130b230
+uhid_hid_start=0xffffffc080c36b18
+skb_site=0xffffffc080d87b24
+hid_open_report=0xffffffc080c28ea4
+wacom_hid_str=0xffffffc0816654a5
+uhid_raw_request=0xffffffc080c36d00
+selinux_state=0xffffffc08239a170
+wacom_udev_list_lock=0xffffffc0822bbc68
+cred_site_low21=0xe5770
+worker_link=0xffffffc080c3730c
+wacom_driver=0xffffffc0822bb870
+selinux_avc=0xffffffc082398950
